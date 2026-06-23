@@ -18,7 +18,7 @@ python gif_bounce.py
 
 Click **Select GIFs**, pick one or more files, and let it run. No save dialog. Outputs land automatically in a `results/` folder created next to the script.
 
-Output filenames follow the pattern `<original_name>_pingpong.gif`. If a file with that name already exists, a counter is appended (`_pingpong_1.gif`, `_pingpong_2.gif`, etc.) so nothing gets overwritten.
+Output filenames match the source filename exactly (`<original_name>.gif`). If a file with that name already exists in `results/`, a counter is appended (`<original_name>_1.gif`, `<original_name>_2.gif`, etc.) so nothing gets overwritten.
 
 ## Batch processing
 
